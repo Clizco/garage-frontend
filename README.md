@@ -12,6 +12,16 @@ Web app used by the field team of **Koli**, a fleet and vehicle-workshop managem
 
 ---
 
+## Screenshots
+
+![Vehicle feed](docs/screenshots/vehicles.webp)
+
+| Check-in / check-out history | Mileage log |
+|---|---|
+| ![Check-in / check-out](docs/screenshots/check-in-out.webp) | ![Mileage log](docs/screenshots/mileage.webp) |
+
+<sub>Screenshots from production; license plates are masked.</sub>
+
 ## Features
 
 - **Vehicle check-in / check-out** — entry and exit inspections with mileage, fuel level, lights, accessories and notes.
